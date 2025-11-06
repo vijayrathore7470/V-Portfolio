@@ -1,0 +1,829 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main {
+    display: flex;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background-color: black;
+    color: rgb(221, 216, 216);
+    display: flex;
+    flex-direction: column;
+}
+
+.h-section1 {
+    background-color: black;
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+
+}
+
+.h-section1 h1 {
+    font-size: 20px;
+    margin-left: 50px;
+}
+
+.h-section1 h1 span {
+    color: blue;
+}
+
+.l-section {
+    background-color: black;
+    color: rgb(189, 183, 183);
+    width: 100%;
+    height: 45vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.l-section a {
+
+    width: 100%;
+    padding: 8px 40px;
+    height: 7vh;
+
+
+}
+
+.l-section a i {
+    margin: 10px;
+
+}
+
+.l-section a:hover {
+    cursor: pointer;
+    background-color: rgb(158, 158, 219);
+    color: white;
+}
+
+.l-section a span:hover {
+    display: block;
+    color: blue;
+
+}
+
+.l-section a span {
+    padding-left: 9px;
+    display: none;
+
+}
+
+.hero-sec1 {
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.img-sec1 {
+    display: flex;
+    align-items: center;
+}
+
+.img-container {
+    position: relative;
+    width: 85%;
+    display: flex;
+    align-items: center;
+
+}
+
+.img-sec1 img {
+    height: 90vh;
+    border-radius: 200px;
+    left: 90px;
+    width: 430px;
+}
+
+.text-sec1 {
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: 30%;
+    height: 25vh;
+    width: 60%;
+    justify-content: center;
+    color: white;
+}
+
+.text-sec1 span {
+    color: coral;
+}
+
+.i-sec1 {
+    width: 80%;
+    padding: 15px 0px;
+
+}
+
+.i-sec1 a {
+    text-decoration: none;
+    cursor: pointer;
+    color: white;
+}
+
+.i-sec1 a i:hover {
+    color: blue;
+}
+
+.sidebar2 {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.sidebar2 a {
+    transition: all;
+    padding: 20px 20px;
+    rotate: 270deg;
+    text-decoration: none;
+    background-color: #90b2e5;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid black;
+    margin: 3px;
+}
+
+.sidebar2 :hover {
+    border-radius: 100px;
+    width: 30px;
+    background-color: blueviolet;
+
+}
+
+.skill-h h2 {
+    height: 12vh;
+    width: 100%;
+    background-color: black;
+    padding-left: 150px;
+    display: flex;
+    align-items: center;
+    color: rgb(189, 183, 183);
+}
+
+.skill-h h2 span {
+    color: coral;
+    padding: 5px;
+}
+
+.skill-sec {
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.skill-secM {
+    background-color: yellow;
+    width: 80%;
+    height: 80%;
+    display: flex;
+
+}
+
+.skill-p {
+    background-color: black;
+    color: white;
+    width: 70%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.skill-p p {
+    font-size: 20px;
+}
+
+.skill-Lan {
+    background-color: black;
+    width: 30%;
+    height: 100%;
+}
+
+.skill-B {
+    height: 6vh;
+    font-size: 20px;
+}
+
+.skill-B a {
+    color: brown;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.skill-B a:hover {
+    color: blue;
+}
+
+.skill-i {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    padding: 60px 40px;
+}
+
+.skill-i i {
+    font-size: 50px;
+    background-color: darkgray;
+    border-radius: 100px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    border: 2px solid black;
+    backdrop-filter: blur(10px);
+}
+
+.skill-i i:hover {
+    width: 70px;
+    height: 10vh;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.Hc-h {
+    font-size: 28px;
+    color: white;
+    height: 10vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.HC-sec {
+    height: 55vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.HC-p {
+    width: 30%;
+}
+
+.HC-p p {
+    margin-bottom: 20px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: gray;
+}
+
+.HC-p p:last-child {
+    color: rgb(158, 158, 219);
+    ;
+}
+
+.HC-img {
+    width: 45%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.HC-img img {
+    width: 60%;
+    height: 80%;
+    border-radius: 80px;
+}
+
+.p-secH h1 {
+    height: 12vh;
+    width: 100%;
+    background-color: black;
+    padding-left: 150px;
+    display: flex;
+    align-items: center;
+    color: coral;
+}
+
+.p-secH h1 span {
+    color: red;
+}
+
+.Live {
+    height: 10vh;
+    background-color: orangered;
+    color: rgb(189, 183, 183);
+    width: 10%;
+    border-radius: 50px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.Live a {
+    color: rgb(189, 183, 183);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.Descente,
+.Warsty,
+.Perfume,
+.Netflix {
+    width: 100%;
+    height: 60vh;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sub-Desc,
+.sub-Was,
+.sub-Per,
+.sub-Net {
+    height: 90%;
+    width: 80%;
+    color: coral;
+}
+
+.bottom-sec {
+    background-color: black;
+    height: 75vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sub-bottom {
+    height: 45vh;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.sub-b1 {
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: rgb(189, 183, 183);
+    width: 50%;
+
+}
+
+.sub-b1 h1:first-child {
+    width: 15%;
+    height: 5vh;
+    font-size: 18px;
+    border-bottom: orangered dashed 3px;
+}
+
+.b-b {
+    width: 25%;
+    height: 8vh;
+    font-size: 15px;
+    border-radius: 100px;
+    color: rgb(189, 183, 183);
+    background-color: orangered;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.sub-b1i {
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.sub-b1i a {
+    transition: all;
+    padding: 20px 20px;
+    text-decoration: none;
+    background-color: #90b2e5;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid black;
+    margin: 3px;
+}
+
+.sub-b2 {
+    width: 50%;
+    height: 80%;
+    color: rgb(189, 183, 183);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sub-b2 a {
+    color: orangered;
+}
+
+.sub-b3 {
+    width: 32%;
+    height: 80%;
+    color: rgb(189, 183, 183);
+    position: relative;
+}
+
+.box {
+    border: 2px solid rgb(158, 158, 219);
+    background-color: #0d0f10;
+    height: 75%;
+    position: absolute;
+    left: 30px;
+    width: 100%;
+    top: 60px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.upper-box {
+    width: 95%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 20px;
+}
+
+.b-b:last-child {
+    width: 100%;
+}
+
+.b-b a {
+    font-size: 15px;
+    text-decoration: none;
+    color: rgb(189, 183, 183);
+}
+
+.lower-box {
+    width: 50%;
+    align-items: center;
+    display: flex;
+    height: 30%;
+}
+
+.sub-b1 h1,
+.sub-b2 h1,
+.sub-b3 h1,
+.box1,
+.box2 {
+    font-size: 18px;
+}
+
+@media (max-width:1243px) {
+    .text-sec1 {
+        top: 370px;
+        left: 0px;
+        width: 100%;
+    }
+}
+
+@media (max-width:1171px) {
+    .l-section a {
+        width: 200px;
+    }
+}
+
+@media (max-width:768px) {
+    .main {
+        height: 85vh;
+    }
+
+    .text-sec1 {
+        width: 60%;
+        font-size: 15px;
+        top: 200px;
+    }
+
+    .hero-sec1 {
+        width: 54%;
+    }
+
+    .img-sec1 img {
+        width: 220px;
+        height: 60vh;
+    }
+
+    .sidebar2 {
+        width: 15%;
+    }
+
+    .sidebar2 a {
+        width: 15px;
+        height: 5vh;
+    }
+
+    .skill-p p {
+        font-size: 15px;
+    }
+
+    .skill-i {
+        height: 100%;
+    }
+
+    .skill-i i {
+        width: 80%;
+        font-size: 20px;
+    }
+
+    .HC-p p {
+        font-size: 12px;
+    }
+
+    .HC-img img {
+        position: relative;
+        height: 60%;
+    }
+
+    .sub-Was h1,
+    .sub-Desc h1,
+    .sub-Net h1,
+    .sub-Per h1 {
+        font-size: 20px;
+    }
+
+    .Live {
+        width: 20%;
+        height: 10vh;
+    }
+
+    .sub-b1 h1,
+    .sub-b2 h1,
+    .sub-b3 h1,
+    .box1,
+    .box2 {
+        font-size: 15px;
+    }
+
+    .sub-b2 a {
+        font-size: 10px;
+    }
+
+    .b-b a {
+        font-size: 10px;
+    }
+
+    .b-b button {
+        width: 20px;
+    }
+
+    .sub-b1i {
+        width: 80%;
+    }
+
+    .sub-b1i a {
+        width: 1px;
+        height: 1vh;
+    }
+
+    .sub-b1 h1:first-child {
+        width: 33%;
+    }
+}
+
+@media(max-width:480px) {
+    .main {
+        width: 100%;
+        height: 65vh;
+    }
+
+    .h-section1 {
+        width: 100%;
+        height: 8%;
+    }
+
+    .h-section1 h1 {
+        font-size: 12px;
+        margin-left: 0px;
+    }
+
+    .text-sec1 {
+        width: 100%;
+        font-size: 8px;
+        top: 90px;
+    }
+
+    .sidebar {
+        width: 30%;
+        height: 100%;
+    }
+
+    .l-section {
+        width: 38px;
+    }
+
+    .l-section a {
+        font-size: 11px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding: 30px 25px;
+        width: 20px;
+    }
+
+    .hero-sec1 {
+        width: 79%;
+        height: 100%;
+    }
+
+    .img-sec1 img {
+        width: 100%;
+        height: 60%;
+    }
+
+    .sidebar2 {
+        width: 20%;
+    }
+
+    .sidebar2 a {
+        width: 10px;
+        height: 3vh;
+    }
+
+    .sidebar2 a i {
+        font-size: 10px;
+    }
+
+    .i-sec1 a i {
+        font-size: 10px;
+    }
+
+    .skill-sec {
+        height: 50vh;
+    }
+
+    .skill-h h2,
+    .Hc-h h1,
+    .p-secH h1 {
+        height: 5vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        padding-left: 0;
+    }
+
+    .skill-p p {
+        font-size: 9px;
+    }
+
+    .skill-Lan {
+        display: flex;
+        align-items: center;
+    }
+
+    .skill-i {
+        height: 50%;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .skill-i i {
+        width: 70%;
+        height: 5vh;
+        padding: 0%;
+        margin: 0%;
+        font-size: 15px;
+    }
+
+    .skill-B a {
+        font-size: 10px;
+    }
+
+    .Hc-h {
+        height: 5vh;
+    }
+
+    .HC-sec {
+        height: 35vh;
+    }
+
+    .HC-p p {
+        font-size: 6px;
+    }
+
+    .HC-img img {
+        position: relative;
+        height: 45%;
+    }
+
+    .Descente,
+    .Warsty,
+    .Perfume,
+    .Netflix {
+        height: 48vh;
+    }
+
+    .sub-Was,
+    .sub-Per,
+    .sub-Net,
+    .sub-Desc {
+        height: 48vh;
+    }
+
+    .sub-Was h1,
+    .sub-Desc h1,
+    .sub-Net h1,
+    .sub-Per h1 {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .Live {
+        width: 40%;
+        height: 5vh;
+    }
+
+    .Live a {
+        font-size: 10px;
+    }
+
+    .sub-b2 a {
+        font-size: 8px;
+    }
+
+    .b-b {
+        width: 80%;
+        height: 5vh;
+    }
+
+    .b-b a {
+        font-size: 10px;
+    }
+
+    .b-b:last-child {
+        display: none;
+    }
+
+    .sub-b1 {
+        height: 30vh;
+    }
+
+    .sub-b2 {
+        height: 30vh;
+    }
+
+    .sub-b2 h4 {
+        font-size: 10px;
+    }
+
+    .sub-b1i {
+        position: relative;
+        top: 60px;
+        width: 100%;
+    }
+
+    .sub-b1i a {
+        width: 1px;
+        height: 1vh;
+    }
+
+    .bottom-sec {
+        height: 50vh;
+    }
+
+    .box {
+        height: 60%;
+        left: 15px;
+    }
+}
+@media(min-width:350px ) and (max-width:500px)  {
+   .text-sec1 {
+        width: 80%;
+        font-size: 12px;
+        top: 200px;
+    }
+
+}
+    
